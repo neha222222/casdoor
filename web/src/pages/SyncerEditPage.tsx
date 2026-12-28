@@ -17,7 +17,7 @@ import {ActionSelect} from "@/components/common/ActionSelect";
 
 const TYPES = [
   "Database", "Keycloak", "WeCom", "Azure AD", "Active Directory", "Google Workspace",
-  "DingTalk", "Lark", "Okta", "SCIM", "AWS IAM", "Plugin",
+  "DingTalk", "Lark", "Okta", "JumpCloud", "SCIM", "AWS IAM", "Plugin",
 ];
 
 const DATABASE_TYPES = [
@@ -34,7 +34,7 @@ const SYNCER_TABLE_TYPES = ["string", "integer", "boolean"];
 
 /** the types that talk to an API instead of a database, so they have no schema fields */
 const API_TYPES = [
-  "WeCom", "Azure AD", "Google Workspace", "DingTalk", "Lark", "Okta", "SCIM", "AWS IAM", "Plugin",
+  "WeCom", "Azure AD", "Google Workspace", "DingTalk", "Lark", "Okta", "JumpCloud", "SCIM", "AWS IAM", "Plugin",
 ];
 
 /** the types that need a commercial edition license */
