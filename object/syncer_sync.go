@@ -204,7 +204,7 @@ func (syncer *Syncer) forbidRemovedUsers(users []*User, myOUsers map[string]*Use
 
 // syncsUserGroups reports whether the syncer reads the group membership of the users from the upstream directory
 func (syncer *Syncer) syncsUserGroups() bool {
-	return syncer.Type == "Google Workspace"
+	return syncer.Type == "Google Workspace" || syncer.Type == "JumpCloud"
 }
 
 // syncUserGroups puts the existing users into the groups they have upstream, keeping the groups the upstream directory does not have

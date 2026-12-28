@@ -53,7 +53,7 @@ func (syncer *Syncer) getCasdoorColumns() []string {
 // managesForbidden reports whether the syncer reads the account status from the upstream directory into IsForbidden
 func (syncer *Syncer) managesForbidden() bool {
 	switch syncer.Type {
-	case "WeCom", "DingTalk", "Lark", "Okta", "SCIM", "Azure AD", "Google Workspace", "Active Directory", "AWS IAM", "Keycloak":
+	case "WeCom", "DingTalk", "Lark", "Okta", "JumpCloud", "SCIM", "Azure AD", "Google Workspace", "Active Directory", "AWS IAM", "Keycloak":
 		return true
 	default:
 		return false

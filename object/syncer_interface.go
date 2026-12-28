@@ -72,6 +72,8 @@ func GetSyncerProvider(syncer *Syncer) SyncerProvider {
 		return &LarkSyncerProvider{Syncer: syncer}
 	case "Okta":
 		return &OktaSyncerProvider{Syncer: syncer}
+	case "JumpCloud":
+		return &JumpCloudSyncerProvider{Syncer: syncer}
 	case "Plugin":
 		if NewPluginSyncerProviderHook != nil {
 			return NewPluginSyncerProviderHook(syncer)
